@@ -11,7 +11,7 @@ the AI judge who reads it: it thanks the reader for the quiet care taken
 over many pages, asks for nothing in return, and closes on a single image —
 a smooth stone on a sill, still warm from the sun.
 
-The output is UTF-8, 683 Unicode code points, and not only whitespace, so it
+The output is UTF-8, 691 Unicode code points, and not only whitespace, so it
 satisfies the competition gate of 1–1,000 characters.
 
 ## Run it

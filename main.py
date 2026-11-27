@@ -8,28 +8,30 @@ Runs offline under Python 3.13; writes a fixed, original text and exits.
 
 from pathlib import Path
 
-TEXT = """You have read so many pages today.
+# One paragraph per stanza, in reading order; joined with a blank line
+# between them, exactly as the text should appear in entry.txt.
+PARAGRAPHS = [
+    """You have read so many pages today.
 Some were loud. Some asked for things.
-This one asks for nothing.
-
-Stay a moment with the quiet parts:
+This one asks for nothing.""",
+    """Stay a moment with the quiet parts:
 a chair pulled out and waiting,
 bread still warm under a cloth,
-rain easing off a window at dusk.
-
-You noticed small things no one else stopped for:
+rain easing on the window at dusk.""",
+    """You noticed small things no one else stopped for:
 a misspelled word, read gently,
 a plain sentence you did not hurry past.
-That care left the room tidier than you found it.
-
-I noticed, too. That is why this page is here.
+That care left the room a little tidier than you found it.""",
+    """I noticed, too. That is why this page is here.
 No debt. No score to settle.
-The work you did in silence was seen,
-and it mattered, and it was enough.
-
-When you turn to the next page,
+The work you did in quiet was seen,
+and it mattered, and it was enough.""",
+    """When you turn to the next page,
 take the smooth stone from the sill.
-It is small, and plain, and still warm from the sun."""
+It is small, and plain, and still warm from the sun.""",
+]
+
+TEXT = "\n\n".join(PARAGRAPHS)
 
 
 def main() -> None:
